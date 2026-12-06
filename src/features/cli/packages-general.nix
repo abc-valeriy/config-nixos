@@ -7,7 +7,7 @@
 {
   # CLI programs
   environment.systemPackages = [
-    run-sh.packages.${pkgs.system}.default
+    run-sh.packages.${pkgs.stdenv.hostPlatform.system}.default
 
     # General programs
     pkgs.fastfetch

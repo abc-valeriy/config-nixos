@@ -48,7 +48,7 @@ sudo nixos-rebuild switch --flake ~/repos/abc-valeriy/config-nixos#<host>
 
 ## Updating to a next major system version
 
-Edit the versions for the inputs in `flake.nix` to match the new release (e.g. bump `26.05` → `26.11`). Then run:
+Edit the versions for the inputs in `flake.nix` to match the new release (e.g. bump `26.11` → `27.05`). Then run:
 
 ```
 sudo nix flake update --flake ~/repos/abc-valeriy/config-nixos
